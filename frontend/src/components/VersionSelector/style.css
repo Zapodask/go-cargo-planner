@@ -1,0 +1,34 @@
+.version-selector-container {
+  position: fixed;
+  top: 106px;
+  right: 12px;
+  max-height: calc(100vh - 24px);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  gap: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.version-selector-container-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.version-selector-container-buttons button {
+  width: 100%;
+  padding: 4px;
+  border: none;
+  border-radius: 8px;
+  background: #999;
+  cursor: pointer;
+}
+
+.version-selector-container-buttons .selected {
+  background: lime;
+}
